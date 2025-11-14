@@ -1,0 +1,2 @@
+# VirtuaalikoneenVarmistaminen
+Ohjeita VMWare-virtuaalikoneen varmistamiseen tuotantoympäristössä
